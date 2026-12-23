@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Reading Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <a href="#shelf">My Bookshelf</a>
+    <a href="#reader">Book Reader</a>
+    <button id="theme-toggle" class="nav-btn">🌙 Dark Mode</button>
+  </nav>
+
+  <!-- Main Header -->
+  <header>
+    <h1>📚 My Personal Library</h1>
+    <p>A distraction-free place to read stories and chapters.</p>
+  </header>
+
+  <main>
+    <!-- Bookshelf Section -->
+    <section id="shelf">
+      <h2>My Bookshelf</h2>
+      <div class="book-card">
+        <h3>Story Title One</h3>
+        <p class="author">by Author / Your Name</p>
+        <p>A short summary of what this story or chapter is about.</p>
+        <a href="#reader" class="button">Start Reading ↓</a>
+      </div>
+    </section>
+
+    <!-- Built-in Reader Section -->
+    <section id="reader" class="reader-box">
+      <div class="reader-header">
+        <div>
+          <h2>📖 Now Reading: Chapter 1</h2>
+          <p class="author">Story Title One</p>
+        </div>
+        
+        <!-- Font Size Controls -->
+        <div class="reader-controls">
+          <button id="font-decrease" class="control-btn" title="Smaller Text">A-</button>
+          <button id="font-increase" class="control-btn" title="Larger Text">A+</button>
+        </div>
+      </div>
+
+      <div id="book-text" class="book-text">
+        <p>Welcome to your custom built-in reader! You can replace these paragraphs with your own original stories, creative writing, or public domain chapters you prepare at home.</p>
+
+        <p>Use the <strong>A-</strong> and <strong>A+</strong> buttons in the top right of this box to adjust the text size, or click <strong>Dark Mode</strong> at the top of the page for easier night reading.</p>
+
+        <p>To add more paragraphs, just wrap each new paragraph inside <code>&lt;p&gt;</code> and <code>&lt;/p&gt;</code> tags inside your <code>index.html</code> file on GitHub.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>Built from scratch & hosted on GitHub Pages</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
