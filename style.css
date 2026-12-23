@@ -1,0 +1,164 @@
+/* Color Variables for Light & Dark Mode */
+:root {
+  --bg-color: #f4f1ea;
+  --card-bg: #ffffff;
+  --reader-bg: #fffdf9;
+  --text-color: #2c2c2c;
+  --muted-text: #666666;
+  --accent-color: #2b593f;
+  --accent-hover: #1e402d;
+  --border-color: #dcd6c8;
+}
+
+body.dark-mode {
+  --bg-color: #121212;
+  --card-bg: #1e1e1e;
+  --reader-bg: #181818;
+  --text-color: #e4e4e4;
+  --muted-text: #a0a0a0;
+  --accent-color: #4caf50;
+  --accent-hover: #388e3c;
+  --border-color: #333333;
+}
+
+/* Base Page Styling */
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 20px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+/* Navigation Bar */
+nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--accent-color);
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.nav-btn {
+  margin-left: auto;
+  background: var(--card-bg);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Header */
+header {
+  padding: 35px 0;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.2rem;
+  margin-bottom: 8px;
+}
+
+/* Sections & Cards */
+section {
+  background: var(--card-bg);
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+}
+
+.book-card {
+  border-left: 4px solid var(--accent-color);
+  padding-left: 16px;
+  margin-top: 15px;
+}
+
+.author {
+  font-style: italic;
+  color: var(--muted-text);
+  margin-top: 0;
+}
+
+/* Book Reader Styling */
+.reader-box {
+  background-color: var(--reader-bg);
+  padding: 35px;
+}
+
+.reader-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 2px solid var(--border-color);
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+}
+
+.reader-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.control-btn {
+  background: var(--card-bg);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.control-btn:hover {
+  border-color: var(--accent-color);
+}
+
+.book-text {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  line-height: 1.85;
+}
+
+.book-text p {
+  margin-bottom: 18px;
+}
+
+/* Buttons */
+.button {
+  display: inline-block;
+  background-color: var(--accent-color);
+  color: white;
+  padding: 8px 16px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.button:hover {
+  background-color: var(--accent-hover);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  color: var(--muted-text);
+  font-size: 0.9rem;
+  margin-top: 40px;
+}
