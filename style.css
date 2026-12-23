@@ -162,3 +162,37 @@ footer {
   font-size: 0.9rem;
   margin-top: 40px;
 }
+
+
+/* Story-to-story navigation */
+.chapter-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-color);
+}
+
+.button.secondary {
+  background: var(--card-bg);
+  color: var(--accent-color);
+  border: 1px solid var(--border-color);
+}
+
+.button.secondary:hover {
+  background: var(--bg-color);
+}
+
+.story-title {
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+
+.section-heading {
+  margin-top: 30px;
+  margin-bottom: 16px;
+  color: var(--accent-color);
+}
